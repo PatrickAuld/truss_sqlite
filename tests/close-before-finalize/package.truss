@@ -1,0 +1,4 @@
+package "sqlite-close-before-finalize" {
+    requires SqliteQuery from "truss/database/sqlite/query" version "1.0.0"
+    bind SqliteQuery to provider "patrickauld/sqlite" version "1.0.0"
+}

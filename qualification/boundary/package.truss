@@ -1,0 +1,10 @@
+package "sqlite-boundary-reader" {
+    requires SqliteQuery from "truss/database/sqlite/query" version "1.0.0"
+    bind SqliteQuery to provider "patrickauld/sqlite" version "1.0.0"
+    requires Files from "truss/io/files" version "1.0.0"
+    bind Files to provider "truss/io/files/local" version "1.0.0"
+    requires Process from "truss/system/process" version "1.0.0"
+    bind Process to provider "truss/system/process/system" version "1.0.0"
+    requires TextFormat from "truss/text/format" version "1.0.0"
+    bind TextFormat to provider "truss/text/format/inline" version "1.0.0"
+}

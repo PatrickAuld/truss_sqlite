@@ -1,0 +1,105 @@
+truss-proof-v1
+
+claim operation SystemSqliteQuery.bind_blob {
+  subject 5a4dc10ef4a12d28f1f95408000fe60a08c2343928582bf0a868fc7db2d519ad
+}
+
+claim operation SystemSqliteQuery.bind_integer {
+  subject ea3bccaa96932dbc117a21d1e4dd4cbef5750308515cba560a9dd9444aaae653
+}
+
+claim operation SystemSqliteQuery.bind_null {
+  subject 6169705aeaadcbde844666650c1a969ac9407a45d9f60d911e00166b96d49d0c
+}
+
+claim operation SystemSqliteQuery.bind_text {
+  subject a7a218ce8849743d70b56b6a1c1b964fc0a6548842191eff5356d3ef5820d9fa
+}
+
+claim operation SystemSqliteQuery.close {
+  subject 63fa94f5b3db6a58f53ab15af2c438814c6fb39180ef5ed3e7996d6ca8025a7c
+}
+
+claim operation SystemSqliteQuery.column_byte {
+  subject 63050d42ea91881fccb56b10c77384aba4bfdf2d3214ad10db6ac52574de0323
+}
+
+claim operation SystemSqliteQuery.column_count {
+  subject 9ca1cd036c609752189f098fd84598a051a01afd80a67188f8eeede95e180d0f
+}
+
+claim operation SystemSqliteQuery.column_integer {
+  subject 7ea6fbd8f568167af41ef121bee5e4ea6828107207f1e472bc7b7db93140d960
+}
+
+claim operation SystemSqliteQuery.column_kind {
+  subject 9c83f74485885d307f2bc8d6f3359a766720763e9c1ee1985a589114f6cef74c
+}
+
+claim operation SystemSqliteQuery.column_length {
+  subject 826984bc5d7b3f589e38260c8e8b882b4d6d0b649086b81ddae8732850e8f59a
+}
+
+claim operation SystemSqliteQuery.database_ready {
+  subject ab928c271ae18d34eddf72590b19446601769fcd1610d2e0c039282b284f4b5a
+}
+
+claim operation SystemSqliteQuery.finalize {
+  subject 12706c109f4e51b8cb376fe1d2843bfe392075d19d4c04ff83faf387e0e15bd9
+}
+
+claim operation SystemSqliteQuery.finalize_status {
+  subject 8b13fe36b7d51b51d7bf01b4dca0c5d4ef7b88b078ac137e6942feaa8f262c63
+}
+
+claim operation SystemSqliteQuery.open_file {
+  subject 5c1682af68c32656cd75e814d89e5cf7207a5eaa6c22dd3decea524cb7f95760
+}
+
+claim operation SystemSqliteQuery.open_memory {
+  subject 180f3236ff35ac856ba99ff192809d8b736185265c8e08dd3a22c56a9798568f
+}
+
+claim operation SystemSqliteQuery.parameter_count {
+  subject 3251878d23718f488142f8974234531ec3c9d106523bffa6602a9fe448b6eca1
+}
+
+claim operation SystemSqliteQuery.prepare_one {
+  subject 5f78d5018cc5a93b4ea4b67476e187e46f5fa5839a2bfedff735cb122c62fc74
+}
+
+claim operation SystemSqliteQuery.statement_ready {
+  subject a70ab930032e6a95dfa9e8e9f2fc8964e88cece17407046c60328a99b0cbea33
+}
+
+claim operation SystemSqliteQuery.step {
+  subject 7b9c2e2ff056adf34b910ba6070e89d47cff2c5d14da75bf1d18445a7ab61395
+}
+
+claim operation SystemSqliteQuery.step_error {
+  subject 7964481386242fbe8516e0ad216d55cf9cc0b488027e70c4d2137cd398eb629e
+}
+
+claim support SystemSqliteQuery.after_step {
+  subject b33201919ec415a712223720f204099c001e767517c7350bed72b955fe0623b4
+}
+
+claim support SystemSqliteQuery.classify_column {
+  subject 5302a325b73929f5b9a78a66c40dbb5217749bfc2ba46f80b27a14ad074c0af4
+}
+
+claim support SystemSqliteQuery.classify_step {
+  subject f624267730ff861ba454a6fc0bcf4cd787bca832ce6cef58c046bbe3b451e315
+}
+
+claim support SystemSqliteQuery.column_type {
+  subject 39e10d43175ceaeca8eed206ea2877b0e308336fd89cfd0b436a3ee0d9647a6d
+}
+
+claim support SystemSqliteQuery.parameter_slot {
+  subject e67f5e0b7a32484903003b0f7a1bbd6415b278d38cac46cb59f8735ce8afde73
+}
+
+claim support SystemSqliteQuery.step_allowed {
+  subject aca9e058946cbc55f1cb23ec1d9cdde9dc2d15493ec75bfaff18910fb18d860f
+}

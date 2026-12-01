@@ -1,0 +1,3 @@
+bindings
+persistence
+close-before-finalize reject source.type-mismatch
